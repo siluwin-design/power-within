@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About &amp; Contact | Learn to Use the Power Within</title>
+  <meta name="description" content="Why this site exists, what it is and isn't, and a safe way to get in touch.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="19" fill="#1c5557"/>
+          <circle cx="20" cy="17" r="7" fill="#f2b45a"/>
+          <path d="M4 27 Q20 20 36 27 L36 32 Q20 42 4 32 Z" fill="#e3efe6"/>
+          <path d="M20 31 V24 M20 26 Q16 24 15 21 M20 25 Q24 23 25 20" stroke="#1c5557" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span>Learn to Use<br>the Power Within</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span><span class="label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="unlock.html">Ways to Grow</a></li>
+          <li><a href="tools.html">Tools &amp; Exercises</a></li>
+          <li><a href="stories.html">Stories</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="about.html" aria-current="page">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">About &amp; contact</span>
+        <h1 id="page-title">Why this site exists</h1>
+        <p class="lead">Many people carry a dream quietly for years, unsure where to begin or whether they’re “allowed” to try. This site is here to say: you are — and you can start small.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="purpose-title">
+      <div class="container">
+        <div class="grid grid-2" style="align-items:start">
+          <div>
+            <h2 id="purpose-title">Our purpose</h2>
+            <p>Learn to Use the Power Within offers warm, practical ideas to help people of every age understand what might be holding them back and find realistic ways to move forward.</p>
+            <p>We believe in steady progress over quick fixes, kindness over pressure, and the idea that asking for help is a strength.</p>
+            <h3>What this site is</h3>
+            <ul>
+              <li>A free collection of ideas, exercises, and encouragement</li>
+              <li>A place to reflect at your own pace</li>
+              <li>Written for all ages, backgrounds, and starting points</li>
+            </ul>
+            <h3>What this site isn’t</h3>
+            <ul>
+              <li>A promise of instant or guaranteed success</li>
+              <li>A substitute for professional medical, mental health, legal, or financial advice</li>
+              <li>An emergency service — if you need urgent help, please see <a href="resources.html#support">where to find support</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2>Our values</h2>
+            <ol class="path">
+              <li><h3>Grounded</h3><p>Honest, realistic encouragement.</p></li>
+              <li><h3>Inclusive</h3><p>Welcoming whatever your age or stage.</p></li>
+              <li><h3>Kind</h3><p>Progress, not perfection.</p></li>
+              <li><h3>Private</h3><p>Your worksheet answers stay on your device.</p></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="contact" aria-labelledby="contact-title">
+      <div class="container narrow">
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Have a question, a suggestion for a resource, or feedback about the site? We’d be glad to hear from you. Use the form below — we don’t publish personal phone numbers, addresses, or email addresses on this site.</p>
+
+        <div class="privacy-note" style="margin-bottom:1.5rem">
+          <p style="margin:0"><strong>Keeping you safe:</strong> Please don’t include sensitive details such as passwords, bank or card numbers, home addresses, or health records. A first name or nickname is fine. We’ll only use your email address to reply to you. This form is not monitored for emergencies.</p>
+        </div>
+
+        <!--
+          NOTE FOR THE SITE OWNER:
+          This form is not yet connected to a message service.
+          To make it work, set the form's action="" to the endpoint provided
+          by a privacy-respecting form service or your own server, and
+          keep method="post". Until then, submissions are not sent anywhere.
+        -->
+        <form id="contact-form" class="form-card" action="#" method="post" novalidate>
+          <p style="font-size:1rem">Fields marked <span class="required" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+          <div class="field">
+            <label for="c-name">Your name or nickname <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="c-name" name="name" autocomplete="nickname" required aria-describedby="c-name-error">
+            <p class="error-msg" id="c-name-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="c-email">Email address, so we can reply <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="c-email" name="email" autocomplete="email" required aria-describedby="c-email-hint c-email-error">
+            <span class="hint" id="c-email-hint">We never share or display your email address.</span>
+            <p class="error-msg" id="c-email-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="c-topic">What is your message about? <span class="required" aria-hidden="true">*</span></label>
+            <select id="c-topic" name="topic" required aria-describedby="c-topic-error">
+              <option value="">Choose a topic</option>
+              <option value="question">A question</option>
+              <option value="resource">Suggest a resource</option>
+              <option value="feedback">Feedback about the site</option>
+              <option value="accessibility">Report an accessibility problem</option>
+              <option value="other">Something else</option>
+            </select>
+            <p class="error-msg" id="c-topic-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="c-message">Your message <span class="required" aria-hidden="true">*</span></label>
+            <textarea id="c-message" name="message" required aria-describedby="c-message-error" style="min-height:160px"></textarea>
+            <p class="error-msg" id="c-message-error" hidden></p>
+          </div>
+
+          <!-- Simple spam trap: hidden from people, left empty by real visitors -->
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="c-website">Leave this field empty</label>
+            <input type="text" id="c-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" class="btn">Send message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="closing-title">
+      <div class="container">
+        <h2 id="closing-title" class="visually-hidden">Our main message</h2>
+        <div class="message">
+          <p>You don’t need to have everything figured out. <strong>Start with one small step</strong>, learn as you go, and let your goals grow with you.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Learn to Use the Power Within</h2>
+          <p>Practical encouragement for pursuing your dreams one step at a time.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="unlock.html">Ways to Grow</a></li>
+            <li><a href="tools.html">Tools &amp; Exercises</a></li>
+            <li><a href="stories.html">Stories</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get support</h2>
+          <ul>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="resources.html#support">If you need help now</a></li>
+            <li><a href="about.html#contact">Contact us</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-note">Stories on this site are fictional examples. This site offers general encouragement and is not a substitute for professional, medical, or mental health advice. If you are in danger or crisis, contact your local emergency number. &copy; <span id="year">2026</span> Learn to Use the Power Within.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
